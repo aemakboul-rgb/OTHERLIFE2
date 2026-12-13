@@ -1,0 +1,8 @@
+.git/
+.github/
+.gitignore
+.wrangler/
+wrangler.jsonc
+node_modules/
+.env*
+.dev.vars*

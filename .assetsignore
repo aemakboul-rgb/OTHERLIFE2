@@ -6,3 +6,5 @@ wrangler.jsonc
 node_modules/
 .env*
 .dev.vars*
+
+*.mjs
